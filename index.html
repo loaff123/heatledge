@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>HeatLedge · Heat recovery targets</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header>
+      <div>
+        <svg viewBox="0 0 40 34" width="40" aria-hidden="true">
+          <path d="M2 9H19L26 2M2 17H22L34 5" stroke="#ff8855" stroke-width="5" fill="none" />
+          <path d="M38 17H30L15 32M38 25H33L26 32" stroke="#6addc6" stroke-width="5" fill="none" />
+        </svg>
+        <b>HeatLedge</b><span data-i="brand"></span><button id="lang"></button>
+      </div>
+    </header>
+    <main>
+      <div class="top">
+        <div>
+          <h1 data-i="title"></h1>
+          <p data-i="desc"></p>
+        </div>
+        <div class="tools">
+          <select id="sample"></select
+          ><button id="edit" data-i="edit"></button>
+        </div>
+      </div>
+      <div id="stats" aria-live="polite"></div>
+      <div class="grid">
+        <section>
+          <h2 data-i="curve"></h2>
+          <div class="key"><span data-i="current"></span><span data-i="open"></span></div>
+          <div id="plot"></div>
+          <label class="range" for="at"
+            ><span data-i="approach"></span><output id="degree"></output
+          ></label>
+          <input type="range" min="0" id="at" />
+          <div class="budget">
+            <label for="budget" data-i="budget"></label
+            ><input type="number" id="budget" step="1" min="0" max="11200000" />
+          </div>
+          <p id="answer" role="status"></p>
+        </section>
+        <section>
+          <h2 data-i="pairs"></h2>
+          <p data-i="help"></p>
+          <div class="scroll" id="matrix"></div>
+          <h3 data-i="review"></h3>
+          <div id="gain"></div>
+          <p data-i="caution"></p>
+        </section>
+      </div>
+      <details open>
+        <summary data-i="inputs"></summary>
+        <div id="streams"></div>
+      </details>
+      <details>
+        <summary data-i="proof"></summary>
+        <p data-i="explain"></p>
+        <div class="proof">
+          <div>
+            <h3 data-i="cuts"></h3>
+            <div id="cut"></div>
+          </div>
+          <div>
+            <h3 data-i="pieces"></h3>
+            <div id="lines"></div>
+          </div>
+        </div>
+        <h3 data-i="allocation"></h3>
+        <div class="scroll" id="flow"></div>
+      </details>
+      <div class="tools export">
+        <button id="csv" data-i="csv"></button><button id="save" data-i="save"></button
+        ><button id="result" data-i="result"></button><button id="reset" data-i="reset"></button>
+      </div>
+      <footer><span data-i="scope"></span> · <a href="./LICENSE" download>MIT</a></footer>
+    </main>
+    <dialog aria-labelledby="edtitle">
+      <h2 id="edtitle" data-i="edit"></h2>
+      <div class="tools">
+        <button id="sheet" data-i="paste"></button><button id="asjson">JSON</button>
+      </div>
+      <label for="json" data-i="schema"></label><textarea id="json" spellcheck="false"></textarea>
+      <p id="error" role="alert"></p>
+      <div class="tools">
+        <button id="use" data-i="use"></button><button id="cancel" data-i="cancel"></button>
+      </div>
+    </dialog>
+    <script type="module" src="./app.mjs"></script>
+  </body>
+</html>

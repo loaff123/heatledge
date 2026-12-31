@@ -1,0 +1,1 @@
+{"seed": 641937, "random_cases": 320, "fixed_cases": 1, "curve_probes": 7425, "corruptions_rejected": ["curve", "open", "recovery", "heating", "cooling", "flows", "cut", "gains", "limit"]}
