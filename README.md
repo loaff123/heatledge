@@ -1,5 +1,7 @@
 # HeatLedge
 
+[Try the interactive tool / 在线体验](https://loaff123.github.io/heatledge/)
+
 At a 20 K minimum temperature gap, a conventional heat cascade gives 1,270 kW of recovery for the example plant. Three forbidden stream pairs bring the target down to 1,185 kW. Allowing Drain → Dryer recovers all 85 kW of the difference in this model. Allowing Oil → Wash alone changes nothing.
 
 Use this offline tool to screen heat integration options before exchanger design. It calculates the full curve over continuous temperature gaps, finds the largest gap within a heating ceiling and provides an allocation and a matching upper bound. All calculations run on your device. No runtime packages, tracking, uploads or external assets.
